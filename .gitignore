@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Dataset
+ham10000/
+HAM10000_images_part_1/
+HAM10000_images_part_2/
+*.zip
+
+# Temporary files
+.DS_Store
