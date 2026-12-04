@@ -146,7 +146,7 @@ ham10000-skin-lesion-classification/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/ham10000-skin-lesion-classification.git
+git clone https://github.com/Meghaeliza/ham10000-skin-lesion-classification.git
 ```
 
 ### 2. Navigate to the project folder
